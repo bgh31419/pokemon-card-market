@@ -38,9 +38,9 @@ def load_data(path: Path) -> pd.DataFrame:
                 return by_key[key(candidate)]
         raise ValueError(f"Could not identify {label}. CSV columns: {list(raw.columns)}")
 
-    date_col = find(["date", "month", "timestamp"], "date/month column")
+    date_col = find(["date", "date_time", "month", "timestamp"], "date/month column")
     price_col = find(["used price", "used_price", "price", "ungraded price", "ungraded_price"], "raw/ungraded price column")
-    card_col = find(["product", "card", "name", "product name"], "card/product identifier")
+    card_col = find(["product", "prod_name", "card", "name", "product name"], "card/product identifier")
     d = pd.DataFrame({
         "date": pd.to_datetime(raw[date_col], errors="coerce"),
         "price": pd.to_numeric(raw[price_col].astype(str).str.replace(r"[$,]", "", regex=True), errors="coerce"),
