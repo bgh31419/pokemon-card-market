@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mathematical Chaos, Carefully Separated</title>
+  <link rel="stylesheet" href="chaos.css">
+</head>
+<body>
+  <header><p class="eyebrow">SUPPLEMENT · NONLINEAR SYSTEMS</p><h1>Chaos is a mathematical lens,<br><em>not a claim about card prices.</em></h1><p class="dek">A logistic-map illustration connects the project to nonlinear dynamics while keeping the empirical conclusion grounded in the 59-month price sample.</p></header>
+  <main>
+    <section class="lead"><p class="eyebrow">THE MAP</p><h2>A small rule can produce a complex trajectory.</h2><p>The logistic map is the discrete nonlinear system <code>x<sub>n+1</sub> = r x<sub>n</sub>(1 − x<sub>n</sub>)</code>, with a state between zero and one. At <code>r = 4</code>, nearby starting states typically separate rapidly; the Lyapunov exponent is positive (the theoretical value is <code>ln 2</code> for almost all starting states).</p></section>
+    <figure><img src="assets/logistic-map-illustration.png" alt="Two close logistic-map trajectories separate at r equals 4, alongside a bifurcation diagram"><figcaption>Figure · Logistic-map sensitivity and bifurcation diagram. The plotted values are simulated from the equation, not observed Pokémon prices.</figcaption></figure>
+    <section class="interpret"><h2>What this does—and does not—show</h2><p>The picture demonstrates that deterministic nonlinear equations can be sensitive to initial conditions. It is an explanatory example from chaos theory, not a model fitted to the Pokémon TCG dataset. The market analysis has only 59 monthly observations, changing card coverage, and a selected high-value sample; those data do not establish deterministic chaos. This supplement therefore adds mathematical context without changing the project's market finding: no strong annual Fourier component was detected, and the fitted ODE describes the observed index weakly.</p><p class="source">Reproducible figure: <code>chaos_illustration.py</code>. Run with Python, NumPy and Matplotlib.</p></section>
+  </main>
+  <footer>Advanced Mathematics · Pokémon card market project</footer>
+</body>
+</html>
