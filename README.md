@@ -28,6 +28,10 @@ As a broader alternative, the Kaggle dataset `davidkim2003/pokemon-pricecharting
 - The first-order ODE fit was weak (R² = 0.081). It is descriptive, not a causal explanation or forecast.
 - The sample is not representative of the whole Pokémon card market. Chaos is illustrated with a separate logistic-map simulation and is not inferred from the market data.
 
+## Generative AI disclosure
+
+ChatGPT (OpenAI) was used as an assistant during project development to help structure the workflow, explain and troubleshoot code, and improve wording. The author ran the analysis, reviewed the data-derived results, and is responsible for the final interpretation and conclusions. AI suggestions were treated as assistance and checked against the project files and computed outputs.
+
 ## Reproduction
 
 1. Create a Python environment and install `requirements.txt`.
