@@ -20,6 +20,14 @@ As a broader alternative, the Kaggle dataset `davidkim2003/pokemon-pricecharting
 2. **Differential-equation model.** Let `x(t) = ln(I(t))`, where `I(t)` is the monthly index. Estimate the continuous-time mean-reverting model `dx/dt = a - k x + A cos(2πt/12) + B sin(2πt/12)`. Compare its fitted path with the observed index and report parameter uncertainty / goodness-of-fit. The fitted equation is a compact description, not a causal model.
 3. **Chaos (interpretive boundary).** The course notes introduce nonlinear systems and chaos. This project will not infer deterministic chaos from a short, noisy, aggregated market series. A logistic-map simulation may be included as a mathematical illustration, explicitly separate from market evidence.
 
+## Main findings
+
+- The analysis used 23,185 positive-price rows for 540 selected cards across 59 months, from January 2021 to November 2025. Monthly coverage varied (median 402 cards).
+- The largest non-zero periodogram peak was 59 months, the length of the observation window. It does not establish a recurring cycle.
+- The annual Fourier component explained little variation in the log index (R² = 0.003).
+- The first-order ODE fit was weak (R² = 0.081). It is descriptive, not a causal explanation or forecast.
+- This selected sample is not representative of the whole Pokémon card market; chaos was not inferred from these data.
+
 ## Reproduction
 
 1. Create a Python environment and install `requirements.txt`.
